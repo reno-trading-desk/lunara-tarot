@@ -2,7 +2,15 @@
 
 **[Buka Lunara Tarot di HP atau desktop](https://lunara-tarot-id.netlify.app/)**
 
-Bacaan tarot dalam bahasa Indonesia untuk ponsel dan desktop. Pilih sesi pribadi atau berdua, tentukan topik, lalu tarik lima kartu. Setiap sesi menyertakan pertanyaan refleksi, catatan pribadi, dan rangkuman yang bisa dicetak.
+[Bahasa Indonesia](https://lunara-tarot-id.netlify.app/?lang=id) · [English](https://lunara-tarot-id.netlify.app/?lang=en)
+
+A five-card tarot reading in English and Indonesian. Switch between ID and EN during a session to keep your cards, question and notes. Your own text stays in the language you wrote it in.
+
+Bacaan tarot dalam bahasa Indonesia dan Inggris untuk ponsel dan desktop. Pilih sesi pribadi atau berdua, tentukan topik, lalu tarik lima kartu. Setiap sesi menyertakan pertanyaan refleksi, catatan pribadi, dan rangkuman yang bisa dicetak.
+
+## Bahasa
+
+Gunakan tombol ID atau EN di bagian atas halaman. Tautan dengan parameter `?lang=id` atau `?lang=en` langsung memilih bahasa yang diminta. Tanpa parameter, Lunara mengikuti pilihan terakhir di perangkat atau bahasa peramban saat pertama dibuka. Hanya preferensi bahasa yang disimpan di penyimpanan lokal. Nama kartu bisa dicari dalam kedua bahasa.
 
 ## Menjalankan situs
 
