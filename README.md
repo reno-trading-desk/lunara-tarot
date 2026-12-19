@@ -26,7 +26,11 @@ Di **Settings → Pages**, pilih **Deploy from a branch**, lalu pilih **main** d
 
 ## Privasi dan cara kerja
 
-Lunara mengacak kartu di peramban. Kata kunci pada cerita membantu menyarankan fokus. Tafsir tertulis dipilih berdasarkan kartu, posisi, topik, dan fokus. Bacaan dirancang untuk refleksi pribadi.
+Saat dikocok di peramban, masing-masing dari 78 kartu punya peluang 50% muncul terbalik. Matikan **Sertakan kartu terbalik** sebelum mengocok jika ingin semua kartu tegak. Setiap kartu punya dua tafsir yang bisa dibandingkan di perpustakaan kartu. Posisi kartu yang dipilih tetap sama saat berganti bahasa.
+
+Kamu bisa menulis pertanyaan sendiri atau memakai saran. Lunara mengenali kata kunci dalam pertanyaan dan cerita di perangkat. Periksa fokus dan **Maksud pertanyaan** sebelum mengocok. Kamu bisa mengoreksi keduanya. Rangkuman memadukan panduan tertulis dengan kartu, arah kartu, posisi dalam bacaan, dan maksud pertanyaan. Pencocokan otomatis bisa melewatkan nuansa. Gunakan bacaan untuk refleksi pribadi.
+
+Reversals are enabled by default with an independent 50% chance per card. To draw only upright cards, turn off **Include reversed cards** before shuffling. Both custom and suggested questions use local rules and written interpretations. Review the focus and **Question intent** before you draw.
 
 Aplikasi tidak mengirim nama, cerita, atau catatan sesi ke server. Data sesi hilang saat sesi baru dimulai atau halaman dimuat ulang. PDF yang disimpan pengguna dapat memuat data pribadi.
 
