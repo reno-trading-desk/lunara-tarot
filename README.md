@@ -4,9 +4,9 @@
 
 [Bahasa Indonesia](https://lunara-tarot-id.netlify.app/?lang=id) · [English](https://lunara-tarot-id.netlify.app/?lang=en)
 
-A five-card tarot reading in English and Indonesian. Switch between ID and EN during a session to keep your cards, question and notes. Your own text stays in the language you wrote it in.
+A five-card tarot reading in English and Indonesian. Choose any five numbers from a shuffled 78-card deck. Tap a selection again to change it before revealing the cards. Switch between ID and EN during a session to keep your cards, question and notes. Your own text stays in the language you wrote it in.
 
-Bacaan tarot dalam bahasa Indonesia dan Inggris untuk ponsel dan desktop. Pilih sesi pribadi atau berdua, tentukan topik, lalu tarik lima kartu. Setiap sesi menyertakan pertanyaan refleksi, catatan pribadi, dan rangkuman yang bisa dicetak.
+Bacaan tarot dalam bahasa Indonesia dan Inggris untuk ponsel dan desktop. Pilih sesi pribadi atau berdua, tentukan topik, lalu pilih lima nomor dari 1–78. Ketuk kembali kartu terpilih untuk menggantinya sebelum dibuka. Nomor menandai posisi setelah kartu dikocok. Setiap sesi menyertakan pertanyaan refleksi, catatan pribadi, dan rangkuman yang bisa dicetak.
 
 ## Bahasa
 
