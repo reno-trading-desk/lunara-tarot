@@ -18,7 +18,11 @@ Buka `index.html` di peramban modern. Ilustrasi 78 kartu, latar, font, dan kode 
 
 ## Publikasi
 
-Situs utama di Netlify memakai salinan statis `index.html`. Setelah mengubah berkas di GitHub, unggah versi baru ke Netlify untuk memperbarui situs. Publikasi otomatis belum terhubung.
+Untuk publikasi di Netlify, letakkan `index.html`, `robots.txt`, dan `sitemap.xml` di direktori publik yang sama. Untuk penggunaan pribadi secara luring, cukup buka `index.html`. Setelah mengubah berkas di GitHub, unggah versi baru ke Netlify untuk memperbarui situs. Publikasi otomatis belum terhubung.
+
+### Pencarian Google
+
+Alamat utama yang dicantumkan di metadata dan peta situs adalah https://lunara-tarot-id.netlify.app/. Kedua pilihan bahasa menggunakan halaman yang sama. Jika domain berganti, sesuaikan alamat di ketiga berkas publik. Pemilik situs bisa memantau pengindeksan melalui Google Search Console dengan properti awalan URL yang sama.
 
 ### GitHub Pages (opsional)
 

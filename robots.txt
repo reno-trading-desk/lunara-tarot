@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lunara-tarot-id.netlify.app/sitemap.xml
